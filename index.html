@@ -1,0 +1,2212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>양우진 포트폴리오 | 영어영문학 · 경영학</title>
+  <meta name="description" content="가톨릭대학교 영어영문학과·경영학과 복수전공 양우진의 포트폴리오입니다. 방송 데이터 분석, 아마존 비즈니스 분석 프로젝트와 외국어·분석 역량을 소개합니다.">
+  <meta name="theme-color" content="#111214">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23C8102E'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='13' font-weight='700' text-anchor='middle' fill='white'%3EYW%3C/text%3E%3C/svg%3E">
+  <style>
+    /* =========================================================
+       1. 기본 변수 (붉은색 · 회색 · 검은색)
+       ========================================================= */
+    :root {
+      --red: #C8102E;
+      --red-dark: #8E0B20;
+      --red-soft: #FBE9EC;
+      --black: #111214;
+      --ink: #1B1C1F;
+      --gray-900: #2A2B2F;
+      --gray-700: #4A4C52;
+      --gray-600: #60636A;
+      --gray-300: #C9CBD0;
+      --gray-200: #E3E4E7;
+      --gray-100: #F3F3F5;
+      --white: #FFFFFF;
+
+      --header-h: 64px;
+      --radius: 14px;
+      --max-w: 1160px;
+      --shadow: 0 10px 30px rgba(17, 18, 20, 0.08);
+      --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+              "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-padding-top: calc(var(--header-h) + 12px);
+      -webkit-text-size-adjust: 100%;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      overflow-x: hidden;
+    }
+    html.modal-open, html.modal-open body { overflow: hidden; }
+
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; }
+    h1, h2, h3, h4, p { margin: 0; }
+    ul, ol { margin: 0; padding: 0; }
+
+    :focus-visible {
+      outline: 3px solid var(--red);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .container {
+      width: min(100% - 40px, var(--max-w));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -60px;
+      z-index: 200;
+      padding: 10px 16px;
+      background: var(--red);
+      color: var(--white);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0);
+      white-space: nowrap; border: 0;
+    }
+
+    /* =========================================================
+       2. 헤더 · 메뉴
+       ========================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--black);
+      color: var(--white);
+      border-bottom: 3px solid var(--red);
+    }
+    .header-inner {
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: var(--red);
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--gray-300);
+      letter-spacing: 0.08em;
+    }
+
+    .site-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 4px;
+    }
+    .site-nav a {
+      display: block;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--gray-200);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .site-nav a:hover { color: var(--white); background: var(--gray-900); }
+    .site-nav a.is-active,
+    .site-nav a[aria-current="true"] {
+      color: var(--white);
+      background: var(--red);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--gray-700);
+      border-radius: 10px;
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      position: relative;
+    }
+    .menu-toggle span {
+      position: absolute;
+      left: 11px;
+      width: 20px; height: 2px;
+      background: var(--white);
+    }
+    .menu-toggle span:nth-child(1) { top: 14px; }
+    .menu-toggle span:nth-child(2) { top: 20px; }
+    .menu-toggle span:nth-child(3) { top: 26px; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) { top: 20px; transform: rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) { top: 20px; transform: rotate(-45deg); }
+
+    /* =========================================================
+       3. 공통 섹션 · 버튼 · 카드
+       ========================================================= */
+    section { padding: 88px 0; }
+    .section-alt { background: var(--gray-100); }
+
+    .section-head { margin-bottom: 40px; max-width: 720px; }
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--black);
+    }
+    .section-desc { margin-top: 12px; color: var(--gray-600); }
+
+    /* 섹션 제목 옆 책 그림: 흐름 안에 배치해 본문·버튼을 가리지 않음 */
+    .section-head-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .section-head-row .section-head { margin-bottom: 0; min-width: 0; }
+    .book-deco {
+      flex: none;
+      width: 170px;
+      height: auto;
+      pointer-events: none;
+      user-select: none;
+    }
+    .book-deco.small { width: 130px; }
+    .footer-book { width: 34px; height: auto; flex: none; }
+
+    /* =========================================================
+       흩날리는 종이 (섹션마다 배경층에만 배치 → 본문·버튼을 가리지 않음)
+       ========================================================= */
+    main > section { position: relative; }
+    main > section > .container { position: relative; z-index: 1; }
+    .paper-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* 세로 이동 담당: 높이가 섹션과 같아서 translateY(100%) = 섹션 높이만큼 낙하 */
+    .paper-fall {
+      position: absolute;
+      top: 0;
+      height: 100%;
+      width: 0;
+      animation: paper-fall var(--fall, 18s) linear var(--delay, 0s) infinite;
+    }
+    /* 좌우 흔들림 + 뒤집힘 담당 */
+    .paper {
+      position: absolute;
+      top: -56px;
+      left: 0;
+      width: var(--size, 26px);
+      height: calc(var(--size, 26px) * 38 / 30);
+      max-width: none; /* 전역 svg max-width:100% 규칙 해제 (부모 폭이 0이므로) */
+      opacity: var(--op, 0.6);
+      animation: paper-sway var(--sway, 3.6s) ease-in-out var(--delay, 0s) infinite alternate;
+      filter: drop-shadow(0 3px 4px rgba(17, 18, 20, 0.12));
+    }
+    @keyframes paper-fall {
+      from { transform: translateY(0); }
+      to   { transform: translateY(calc(100% + 70px)); }
+    }
+    @keyframes paper-sway {
+      0%   { transform: translateX(-22px) rotate(-24deg) rotateY(0deg); }
+      50%  { transform: translateX(0) rotate(4deg) rotateY(90deg); }
+      100% { transform: translateX(22px) rotate(22deg) rotateY(180deg); }
+    }
+    html.motion-paused .paper-fall, html.motion-paused .paper,
+    html.tab-hidden .paper-fall, html.tab-hidden .paper,
+    .paper-layer.is-idle .paper-fall, .paper-layer.is-idle .paper {
+      animation-play-state: paused;
+    }
+    .footer-left { display: inline-flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      line-height: 1.2;
+    }
+    .btn-primary { background: var(--red); color: var(--white); }
+    .btn-primary:hover { background: var(--red-dark); }
+    .btn-dark { background: var(--black); color: var(--white); }
+    .btn-dark:hover { background: var(--gray-900); }
+    .btn-outline { border-color: var(--black); color: var(--black); background: var(--white); }
+    .btn-outline:hover { background: var(--black); color: var(--white); }
+    .btn-small { min-height: 40px; padding: 8px 16px; font-size: 0.92rem; }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .chip-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      color: var(--gray-700);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .chip-red { background: var(--red-soft); border-color: #F3C6CE; color: var(--red-dark); }
+
+    /* =========================================================
+       4. 소개 (히어로 + 작업실 그림)
+       ========================================================= */
+    .hero {
+      padding: 72px 0 56px;
+      background:
+        linear-gradient(180deg, var(--white) 0%, var(--white) 70%, var(--gray-100) 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-text { position: relative; z-index: 2; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--black);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      margin-bottom: 20px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.6vw, 3.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--black);
+    }
+    .hero h1 .accent { color: var(--red); }
+    .hero-lead {
+      margin-top: 20px;
+      font-size: 1.06rem;
+      color: var(--gray-700);
+      max-width: 560px;
+    }
+    .hero-facts {
+      margin: 28px 0 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 580px;
+    }
+    .hero-facts div {
+      padding: 12px 14px;
+      border-left: 3px solid var(--red);
+      background: var(--gray-100);
+      border-radius: 0 10px 10px 0;
+    }
+    .hero-facts dt {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--gray-600);
+      letter-spacing: 0.04em;
+    }
+    .hero-facts dd { margin: 2px 0 0; font-weight: 700; color: var(--black); font-size: 0.95rem; }
+    .hero-actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* 작업실 그림 */
+    .hero-visual {
+      margin: 0;
+      position: relative;
+      z-index: 1;
+      min-width: 0;
+    }
+    .scene-frame {
+      position: relative;
+      /* 움직임(떠오름 ±10px, 스크롤 -20px, 마우스 이동)이 테두리 밖으로 넘치지 않도록 여백 확보 */
+      padding: 40px 28px 24px;
+      border-radius: 22px;
+      background: var(--black);
+      overflow: hidden;
+      overflow: clip;
+      perspective: 900px;
+      isolation: isolate;
+    }
+    .scene-frame::before {
+      content: "";
+      position: absolute;
+      inset: auto -30% -45% auto;
+      width: 70%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--red);
+      opacity: 0.18;
+      z-index: -1;
+    }
+    .scene-motion {
+      transform-origin: 50% 55%;
+      will-change: transform;
+      pointer-events: none; /* 그림이 마우스 클릭을 가로채지 않도록 */
+    }
+    .scene-motion svg { width: 100%; height: auto; }
+
+    .scene-caption {
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+    }
+    .scene-caption-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .scene-caption h2 { font-size: 1rem; color: var(--black); }
+    .scene-caption p { font-size: 0.92rem; color: var(--gray-700); }
+    .scene-legend {
+      list-style: none;
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 14px;
+      font-size: 0.86rem;
+      color: var(--gray-700);
+    }
+    .scene-legend li { display: flex; gap: 8px; align-items: baseline; }
+    .scene-legend strong { color: var(--black); white-space: nowrap; }
+    .scene-legend li::before {
+      content: "";
+      flex: none;
+      width: 7px; height: 7px;
+      border-radius: 2px;
+      background: var(--red);
+      transform: translateY(-1px);
+    }
+
+    .motion-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--gray-300);
+      background: var(--gray-100);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .motion-toggle:hover { border-color: var(--black); }
+    .motion-toggle .icon {
+      width: 10px; height: 12px;
+      border-left: 3px solid var(--red);
+      border-right: 3px solid var(--red);
+    }
+    .motion-toggle[data-state="paused"] .icon {
+      border: 0;
+      width: 0; height: 0;
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+      border-left: 10px solid var(--red);
+    }
+    .motion-status { font-size: 0.78rem; color: var(--gray-600); margin-top: 6px; }
+
+    /* 자기소개 카드 */
+    .intro-block { margin-top: 64px; }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      align-items: stretch;
+    }
+    .intro-main {
+      background: var(--black);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .intro-main h2 { font-size: 1.3rem; }
+    .intro-main p { color: var(--gray-200); font-size: 0.95rem; }
+    .intro-main .btn { align-self: flex-start; margin-top: auto; }
+    .value-card {
+      padding: 24px;
+      border-radius: var(--radius);
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-top: 4px solid var(--red);
+    }
+    .value-card .num {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--red);
+      letter-spacing: 0.1em;
+    }
+    .value-card h3 { margin-top: 6px; font-size: 1.1rem; color: var(--black); }
+    .value-card p { margin-top: 8px; font-size: 0.92rem; color: var(--gray-700); }
+
+    /* =========================================================
+       5. 프로젝트
+       ========================================================= */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      overflow: hidden;
+    }
+    .project-top {
+      padding: 26px 28px 22px;
+      background: var(--black);
+      color: var(--white);
+      position: relative;
+    }
+    .project-top::after {
+      content: "";
+      position: absolute;
+      left: 28px; bottom: 0;
+      width: 56px; height: 4px;
+      background: var(--red);
+    }
+    .project-index {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #FF8A9B;
+    }
+    .project-top h3 { margin-top: 6px; font-size: 1.35rem; line-height: 1.35; }
+    .project-meta { margin-top: 6px; font-size: 0.86rem; color: var(--gray-300); }
+    .project-body {
+      padding: 24px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+    .project-body > p { color: var(--gray-700); }
+    .point-list { list-style: none; display: grid; gap: 8px; }
+    .point-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.94rem;
+      color: var(--gray-700);
+    }
+    .point-list li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0.62em;
+      width: 8px; height: 2px;
+      background: var(--red);
+    }
+    .point-list strong { color: var(--black); }
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+    }
+
+    /* =========================================================
+       6. 역량
+       ========================================================= */
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .skill-card { display: flex; flex-direction: column; gap: 18px; }
+    .skill-head { display: flex; align-items: center; gap: 14px; }
+    .skill-icon {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 52px; height: 52px;
+      border-radius: 12px;
+      background: var(--red);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .skill-icon.dark { background: var(--black); }
+    .skill-head h3 { font-size: 1.3rem; color: var(--black); }
+    .skill-head p { font-size: 0.88rem; color: var(--gray-600); }
+    .skill-list { list-style: none; display: grid; gap: 12px; }
+    .skill-list li {
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--gray-100);
+    }
+    .skill-list strong { display: block; color: var(--black); font-size: 0.97rem; }
+    .skill-list span { font-size: 0.9rem; color: var(--gray-700); }
+    .skill-proof {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .proof {
+      flex: 1 1 120px;
+      padding: 12px 14px;
+      border: 1px solid var(--gray-200);
+      border-radius: 10px;
+    }
+    .proof b { display: block; font-size: 1.15rem; color: var(--red); }
+    .proof small { color: var(--gray-600); font-size: 0.8rem; }
+
+    /* =========================================================
+       7. 활동 기록
+       ========================================================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gray-300);
+      background: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .filter-btn:hover { border-color: var(--black); }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--black);
+      border-color: var(--black);
+      color: var(--white);
+    }
+    .filter-count { margin-left: auto; font-size: 0.88rem; color: var(--gray-600); }
+
+    .timeline { list-style: none; position: relative; display: grid; gap: 14px; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 150px; top: 6px; bottom: 6px;
+      width: 2px;
+      background: var(--gray-300);
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .timeline-item[hidden] { display: none; }
+    .timeline-date {
+      padding-top: 18px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--black);
+      text-align: right;
+      padding-right: 14px;
+      position: relative;
+    }
+    .timeline-date::after {
+      content: "";
+      position: absolute;
+      right: -7px; top: 22px; /* 세로선(left:150px) 중앙에 맞춤 */
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--red);
+    }
+    .timeline-card {
+      padding: 18px 22px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+    }
+    .timeline-card h3 { font-size: 1.05rem; color: var(--black); margin-top: 6px; }
+    .timeline-card p { margin-top: 4px; font-size: 0.93rem; color: var(--gray-700); }
+    .timeline-card .btn { margin-top: 12px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--gray-200);
+      color: var(--gray-900);
+    }
+    .tag-study { background: var(--black); color: var(--white); }
+    .tag-extra { background: var(--red); color: var(--white); }
+    .tag-lang { background: var(--gray-200); color: var(--gray-900); }
+
+    /* =========================================================
+       8. 연락처 · 푸터
+       ========================================================= */
+    .contact {
+      background: var(--black);
+      color: var(--white);
+    }
+    .contact .section-title { color: var(--white); }
+    .contact .section-desc { color: var(--gray-300); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .contact-card {
+      border-radius: var(--radius);
+      padding: 28px;
+      background: var(--gray-900);
+      border: 1px solid #3A3B40;
+    }
+    .contact-card.primary { background: var(--red); border-color: var(--red); }
+    .contact-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      opacity: 0.85;
+    }
+    .contact-email {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: clamp(1.15rem, 3vw, 1.65rem);
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .contact-email:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .contact-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .contact-card.primary .btn-dark:hover { background: #000; }
+    .btn-light { background: var(--white); color: var(--black); }
+    .btn-light:hover { background: var(--gray-200); }
+    .copy-status { margin-top: 12px; min-height: 1.4em; font-size: 0.9rem; font-weight: 600; }
+    .contact-list { list-style: none; display: grid; gap: 14px; margin-top: 12px; }
+    .contact-list li { display: grid; gap: 2px; }
+    .contact-list span { font-size: 0.8rem; color: var(--gray-300); }
+    .contact-list strong { font-size: 0.98rem; }
+
+    .site-footer {
+      background: var(--black);
+      color: var(--gray-300);
+      border-top: 1px solid #2E2F34;
+      padding: 22px 0;
+      font-size: 0.85rem;
+    }
+    .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .footer-inner a { color: var(--white); }
+
+    /* =========================================================
+       9. 상세보기 대화상자
+       ========================================================= */
+    .detail-dialog {
+      width: min(100% - 32px, 780px);
+      max-height: min(86vh, 900px);
+      padding: 0;
+      border: 0;
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+    .detail-dialog[open] { display: flex; flex-direction: column; }
+    .detail-dialog::backdrop { background: rgba(17, 18, 20, 0.72); }
+    .detail-dialog.fallback-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      z-index: 300;
+      height: fit-content;
+    }
+    .dialog-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      background: var(--black);
+      color: var(--white);
+      border-bottom: 4px solid var(--red);
+    }
+    .dialog-kicker { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; color: #FF8A9B; }
+    .dialog-head h2 { font-size: 1.3rem; line-height: 1.35; margin-top: 2px; }
+    .dialog-close {
+      flex: none;
+      width: 42px; height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--gray-700);
+      background: transparent;
+      color: var(--white);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .dialog-close:hover { background: var(--red); border-color: var(--red); }
+    .dialog-body {
+      flex: 1 1 auto;
+      min-height: 0; /* 긴 내용이 대화상자 안에서 스크롤되도록 */
+      padding: 24px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      display: grid;
+      gap: 22px;
+    }
+    .dialog-body h3 {
+      font-size: 1.02rem;
+      color: var(--black);
+      padding-left: 10px;
+      border-left: 4px solid var(--red);
+      margin-bottom: 8px;
+    }
+    .dialog-body p, .dialog-body li { font-size: 0.95rem; color: var(--gray-700); }
+    .dialog-body .point-list { gap: 6px; }
+    .detail-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .detail-table th, .detail-table td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--gray-200);
+      vertical-align: top;
+    }
+    .detail-table th { background: var(--gray-100); color: var(--black); white-space: nowrap; }
+    .table-wrap { overflow-x: auto; }
+    .code-block {
+      margin: 0;
+      padding: 16px;
+      border-radius: 10px;
+      background: var(--black);
+      color: #EDEDEF;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .code-block .kw { color: #FF8A9B; font-weight: 700; }
+    .code-block .cm { color: #9A9CA3; }
+    .mail-sample {
+      padding: 16px 18px;
+      border-radius: 10px;
+      background: var(--gray-100);
+      border-left: 4px solid var(--black);
+      font-size: 0.9rem;
+      color: var(--gray-900);
+      white-space: pre-line;
+      word-break: normal;
+    }
+    .steps { list-style: none; counter-reset: step; display: grid; gap: 10px; }
+    .steps li {
+      counter-increment: step;
+      position: relative;
+      padding: 12px 14px 12px 52px;
+      border-radius: 10px;
+      background: var(--gray-100);
+    }
+    .steps li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 14px; top: 12px;
+      font-weight: 800;
+      color: var(--red);
+    }
+    .steps strong { color: var(--black); }
+
+    /* =========================================================
+       10. 반응형 (태블릿 · 모바일)
+       ========================================================= */
+    @media (max-width: 1024px) {
+      .intro-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .intro-main { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 860px) {
+      :root { --header-h: 60px; }
+      section { padding: 64px 0; }
+
+      .menu-toggle { display: inline-block; }
+      .site-nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0;
+        top: 100%;
+        background: var(--black);
+        border-bottom: 3px solid var(--red);
+        padding: 8px 20px 16px;
+        max-height: calc(100vh - var(--header-h));
+        overflow-y: auto;
+      }
+      .site-header.nav-open .site-nav { display: block; }
+      .site-nav ul { flex-direction: column; gap: 4px; }
+      .site-nav a { padding: 14px 12px; font-size: 1rem; }
+
+      /* 모바일: 글 → 그림 순서로 배치 */
+      .hero { padding: 44px 0 40px; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+      .hero-visual { max-width: 520px; width: 100%; margin-inline: auto; }
+
+      .project-grid, .skill-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(100% - 32px, var(--max-w)); }
+      .hero-facts { grid-template-columns: minmax(0, 1fr); }
+      .hero-actions .btn { flex: 1 1 140px; }
+      .scene-frame { padding: 36px 16px 20px; }
+      .scene-legend { grid-template-columns: minmax(0, 1fr); }
+      .intro-grid { grid-template-columns: minmax(0, 1fr); }
+      .card, .contact-card, .intro-main { padding: 22px; }
+      .project-top { padding: 22px; }
+      .project-top::after { left: 22px; }
+      .project-body { padding: 20px 22px 24px; }
+
+      .section-head-row { gap: 12px; margin-bottom: 28px; }
+      .book-deco { width: 84px; }
+      .book-deco.small { width: 72px; }
+
+      .timeline::before { left: 7px; }
+      .timeline-item { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-left: 28px; }
+      .timeline-date { text-align: left; padding: 0; }
+      .timeline-date::after { left: -27px; right: auto; top: 4px; }
+      .filter-count { width: 100%; margin-left: 0; }
+
+      .detail-dialog { width: calc(100% - 20px); max-height: 90vh; }
+      .dialog-head { padding: 18px; }
+      .dialog-body { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- 책 그림 모음 (페이지 곳곳에서 <use>로 재사용, 외부 이미지 없음) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- 펼친 책 -->
+      <symbol id="book-open" viewBox="0 0 160 110">
+        <ellipse cx="80" cy="102" rx="66" ry="5" fill="#111214" opacity="0.08"/>
+        <path d="M10 34 Q45 24 80 36 L80 100 Q45 88 10 98 Z" fill="#8E0B20"/>
+        <path d="M150 34 Q115 24 80 36 L80 100 Q115 88 150 98 Z" fill="#8E0B20"/>
+        <path d="M16 28 Q48 18 80 30 L80 94 Q48 82 16 92 Z" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="1.5"/>
+        <path d="M144 28 Q112 18 80 30 L80 94 Q112 82 144 92 Z" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="1.5"/>
+        <g fill="none" stroke="#C9CBD0" stroke-width="3" stroke-linecap="round">
+          <path d="M26 40 Q48 32 70 40"/>
+          <path d="M26 52 Q48 44 70 52"/>
+          <path d="M26 64 Q48 56 70 64"/>
+          <path d="M26 76 Q42 70 56 74"/>
+          <path d="M90 40 Q112 32 134 40"/>
+          <path d="M90 64 Q112 56 134 64"/>
+          <path d="M90 76 Q112 68 134 76"/>
+        </g>
+        <path d="M90 52 Q112 44 134 52" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round"/>
+        <line x1="80" y1="30" x2="80" y2="94" stroke="#C9CBD0" stroke-width="1.5"/>
+        <path d="M98 86 L98 108 L102 104 L106 108 L106 84 Z" fill="#C8102E"/>
+      </symbol>
+
+      <!-- 쌓인 책 + 연필 -->
+      <symbol id="book-stack" viewBox="0 0 160 120">
+        <ellipse cx="80" cy="110" rx="70" ry="5" fill="#111214" opacity="0.08"/>
+        <rect x="14" y="82" width="130" height="24" rx="4" fill="#111214"/>
+        <rect x="126" y="87" width="14" height="14" rx="2" fill="#F3F3F5"/>
+        <rect x="32" y="82" width="8" height="24" fill="#C8102E"/>
+        <rect x="24" y="60" width="118" height="22" rx="4" fill="#C8102E"/>
+        <rect x="28" y="64" width="12" height="14" rx="2" fill="#FFFFFF"/>
+        <rect x="62" y="68" width="46" height="6" rx="3" fill="#FFFFFF" opacity="0.85"/>
+        <rect x="18" y="40" width="112" height="20" rx="4" fill="#7A7D85"/>
+        <rect x="116" y="44" width="10" height="12" rx="2" fill="#FFFFFF"/>
+        <rect x="40" y="40" width="6" height="20" fill="#111214"/>
+        <rect x="34" y="30" width="66" height="7" rx="2" fill="#4A4C52"/>
+        <polygon points="100,30 112,33.5 100,37" fill="#C9CBD0"/>
+        <rect x="28" y="30" width="8" height="7" rx="2" fill="#C8102E"/>
+      </symbol>
+
+      <!-- 책장 한 칸 -->
+      <symbol id="book-row" viewBox="0 0 190 120">
+        <rect x="4" y="104" width="182" height="8" rx="2" fill="#4A4C52"/>
+        <rect x="14" y="34" width="18" height="70" rx="2" fill="#111214"/>
+        <rect x="14" y="46" width="18" height="4" fill="#C8102E"/>
+        <rect x="34" y="46" width="14" height="58" rx="2" fill="#C8102E"/>
+        <rect x="38" y="56" width="6" height="22" rx="2" fill="#FFFFFF" opacity="0.7"/>
+        <rect x="50" y="28" width="22" height="76" rx="2" fill="#7A7D85"/>
+        <rect x="50" y="88" width="22" height="4" fill="#FFFFFF" opacity="0.6"/>
+        <rect x="74" y="40" width="16" height="64" rx="2" fill="#2A2B2F"/>
+        <rect x="92" y="32" width="20" height="72" rx="2" fill="#C8102E"/>
+        <rect x="92" y="40" width="20" height="3" fill="#111214"/>
+        <rect x="92" y="94" width="20" height="3" fill="#111214"/>
+        <rect x="118" y="42" width="16" height="62" rx="2" fill="#C9CBD0" transform="rotate(18 118 104)"/>
+        <rect x="158" y="78" width="22" height="26" rx="3" fill="#111214"/>
+      </symbol>
+
+      <!-- 흩날리는 종이 (회색 줄 / 붉은 줄) -->
+      <symbol id="paper-sheet" viewBox="0 0 30 38">
+        <path d="M2 2 H21 L28 9 V36 H2 Z" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M21 2 V9 H28 Z" fill="#E3E4E7"/>
+        <rect x="6" y="13" width="17" height="2" rx="1" fill="#C9CBD0"/>
+        <rect x="6" y="19" width="17" height="2" rx="1" fill="#C9CBD0"/>
+        <rect x="6" y="25" width="11" height="2" rx="1" fill="#C9CBD0"/>
+      </symbol>
+      <symbol id="paper-sheet-red" viewBox="0 0 30 38">
+        <path d="M2 2 H21 L28 9 V36 H2 Z" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M21 2 V9 H28 Z" fill="#E3E4E7"/>
+        <rect x="6" y="13" width="13" height="2.5" rx="1.2" fill="#C8102E"/>
+        <rect x="6" y="19" width="17" height="2" rx="1" fill="#C9CBD0"/>
+        <rect x="6" y="25" width="17" height="2" rx="1" fill="#C9CBD0"/>
+      </symbol>
+
+      <!-- 덮은 책 + 책갈피 -->
+      <symbol id="book-closed" viewBox="0 0 140 120">
+        <g transform="rotate(-8 70 60)">
+          <rect x="36" y="18" width="78" height="92" rx="4" fill="#F3F3F5"/>
+          <rect x="28" y="14" width="80" height="96" rx="6" fill="#C8102E"/>
+          <rect x="28" y="14" width="12" height="96" rx="4" fill="#8E0B20"/>
+          <rect x="52" y="38" width="40" height="6" rx="3" fill="#FFFFFF"/>
+          <rect x="52" y="50" width="28" height="4" rx="2" fill="#FFFFFF" opacity="0.7"/>
+          <path d="M82 8 L82 32 L87 27 L92 32 L92 8 Z" fill="#111214"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===================== 헤더 · 메뉴 ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about" aria-label="양우진 포트폴리오 처음으로">
+        <span class="brand-mark" aria-hidden="true">YW</span>
+        <span>양우진<span class="brand-sub">PORTFOLIO</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button"
+              aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#about" data-nav>소개</a></li>
+          <li><a href="#projects" data-nav>프로젝트</a></li>
+          <li><a href="#skills" data-nav>역량</a></li>
+          <li><a href="#activities" data-nav>활동</a></li>
+          <li><a href="#contact" data-nav>연락처</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== 1. 소개 ===================== -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">가상무역회사 지원 포트폴리오</p>
+            <h1 id="hero-title">언어로 연결하고<br>데이터로 설득하는<br><span class="accent">양우진</span>입니다</h1>
+            <p class="hero-lead">
+              가톨릭대학교에서 영어영문학을 전공하고 경영학을 복수전공하고 있습니다.
+              상대의 언어와 맥락을 정확히 읽고, 숫자로 근거를 세우는 방식으로
+              가상무역회사의 해외 거래 현장에서 신뢰받는 실무자가 되겠습니다.
+            </p>
+
+            <dl class="hero-facts">
+              <div><dt>학교</dt><dd>가톨릭대학교</dd></div>
+              <div><dt>전공</dt><dd>영어영문학과 · 경영학과(복수전공)</dd></div>
+              <div><dt>지원 기업</dt><dd>가상무역회사</dd></div>
+              <div><dt>희망 직무</dt><dd>해외영업 · 무역사무</dd></div>
+            </dl>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+              <a class="btn btn-outline" href="#contact">연락하기</a>
+            </div>
+          </div>
+
+          <!-- 작업실 그림: 움직이는 부분은 .scene-motion 안에만 있음 -->
+          <figure class="hero-visual" aria-labelledby="scene-caption-title">
+            <div class="scene-frame" id="scene-frame">
+              <div class="scene-motion" id="scene-motion">
+                <svg viewBox="0 0 520 400" role="img" aria-labelledby="scene-svg-title scene-svg-desc" focusable="false">
+                  <title id="scene-svg-title">양우진의 업무 작업실 그림</title>
+                  <desc id="scene-svg-desc">책상 위에 데이터 차트가 띄워진 모니터, 커피가 담긴 머그컵, 쌓인 책과 서류 클립보드가 있고, 책 위에 붉은색 털뭉치 캐릭터가 앉아 있습니다.</desc>
+
+                  <!-- 벽 -->
+                  <rect x="0" y="0" width="520" height="400" rx="22" fill="#F3F3F5"/>
+                  <rect x="0" y="300" width="520" height="100" fill="#E3E4E7"/>
+
+                  <!-- 벽 액자: 작은 상승 그래프 -->
+                  <rect x="36" y="46" width="92" height="68" rx="6" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="2"/>
+                  <polyline points="50,98 68,86 84,90 100,72 114,62" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <line x1="48" y1="104" x2="116" y2="104" stroke="#C9CBD0" stroke-width="2"/>
+
+                  <!-- 벽 장식: 지구본 선화 (무역) -->
+                  <g fill="none" stroke="#7A7D85" stroke-width="2">
+                    <circle cx="448" cy="86" r="32"/>
+                    <ellipse cx="448" cy="86" rx="14" ry="32"/>
+                    <line x1="416" y1="86" x2="480" y2="86"/>
+                    <path d="M421 70 Q448 78 475 70"/>
+                    <path d="M421 102 Q448 94 475 102"/>
+                  </g>
+                  <circle cx="462" cy="74" r="4" fill="#C8102E"/>
+
+                  <!-- 책상 -->
+                  <polygon points="40,268 480,268 500,294 20,294" fill="#2A2B2F"/>
+                  <rect x="20" y="294" width="480" height="14" fill="#111214"/>
+                  <rect x="44" y="308" width="14" height="80" fill="#111214"/>
+                  <rect x="462" y="308" width="14" height="80" fill="#111214"/>
+
+                  <!-- 모니터 -->
+                  <rect x="243" y="230" width="24" height="40" fill="#4A4C52"/>
+                  <rect x="215" y="270" width="80" height="8" rx="4" fill="#60636A"/>
+                  <rect x="150" y="96" width="210" height="136" rx="10" fill="#111214"/>
+                  <rect x="160" y="106" width="190" height="116" rx="4" fill="#2A2B2F"/>
+                  <circle cx="170" cy="116" r="3" fill="#C8102E"/>
+                  <circle cx="180" cy="116" r="3" fill="#7A7D85"/>
+                  <rect x="192" y="113" width="62" height="6" rx="3" fill="#4A4C52"/>
+                  <g stroke="#4A4C52" stroke-width="1">
+                    <line x1="168" y1="150" x2="342" y2="150"/>
+                    <line x1="168" y1="172" x2="342" y2="172"/>
+                    <line x1="168" y1="194" x2="342" y2="194"/>
+                  </g>
+                  <rect x="172" y="176" width="13" height="30" fill="#7A7D85"/>
+                  <rect x="191" y="158" width="13" height="48" fill="#C8102E"/>
+                  <rect x="210" y="168" width="13" height="38" fill="#7A7D85"/>
+                  <rect x="229" y="144" width="13" height="62" fill="#C8102E"/>
+                  <line x1="168" y1="206" x2="248" y2="206" stroke="#C9CBD0" stroke-width="2"/>
+                  <polyline points="262,196 280,182 298,188 316,162 336,148" fill="none" stroke="#FF8A9B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="316" cy="162" r="3.5" fill="#FFFFFF"/>
+                  <circle cx="336" cy="148" r="4" fill="#FFFFFF"/>
+                  <rect x="262" y="208" width="44" height="5" rx="2.5" fill="#4A4C52"/>
+                  <rect x="312" y="208" width="26" height="5" rx="2.5" fill="#4A4C52"/>
+
+                  <!-- 키보드 -->
+                  <rect x="198" y="282" width="114" height="9" rx="3" fill="#4A4C52"/>
+                  <line x1="206" y1="286.5" x2="304" y2="286.5" stroke="#7A7D85" stroke-width="2" stroke-dasharray="6 3"/>
+
+                  <!-- 책 더미 -->
+                  <rect x="42" y="266" width="88" height="18" rx="3" fill="#C8102E"/>
+                  <rect x="122" y="268" width="6" height="14" fill="#F3F3F5"/>
+                  <rect x="48" y="250" width="80" height="16" rx="3" fill="#4A4C52"/>
+                  <rect x="120" y="252" width="6" height="12" fill="#E3E4E7"/>
+                  <rect x="44" y="236" width="84" height="14" rx="3" fill="#7A7D85"/>
+                  <rect x="120" y="238" width="6" height="10" fill="#F3F3F5"/>
+                  <rect x="56" y="272" width="30" height="4" rx="2" fill="#FFFFFF" opacity="0.7"/>
+
+                  <!-- 붉은색 털뭉치 캐릭터 (둥근 털 뭉치를 겹쳐 복실복실하게) -->
+                  <g transform="translate(0 -4)">
+                    <ellipse cx="77" cy="238" rx="7" ry="4" fill="#8E0B20"/>
+                    <ellipse cx="93" cy="238" rx="7" ry="4" fill="#8E0B20"/>
+                    <!-- 바깥 윤곽 -->
+                    <g fill="#8E0B20">
+                      <circle cx="84" cy="208" r="24"/>
+                      <circle cx="106" cy="208" r="10.5"/>
+                      <circle cx="103.05" cy="219" r="10.5"/>
+                      <circle cx="95" cy="227.05" r="10.5"/>
+                      <circle cx="84" cy="230" r="10.5"/>
+                      <circle cx="73" cy="227.05" r="10.5"/>
+                      <circle cx="64.95" cy="219" r="10.5"/>
+                      <circle cx="62" cy="208" r="10.5"/>
+                      <circle cx="64.95" cy="197" r="10.5"/>
+                      <circle cx="73" cy="188.95" r="10.5"/>
+                      <circle cx="84" cy="186" r="10.5"/>
+                      <circle cx="95" cy="188.95" r="10.5"/>
+                      <circle cx="103.05" cy="197" r="10.5"/>
+                    </g>
+                    <!-- 털 몸통 -->
+                    <g fill="#D7263D">
+                      <circle cx="84" cy="208" r="23"/>
+                      <circle cx="106" cy="208" r="9"/>
+                      <circle cx="103.05" cy="219" r="9"/>
+                      <circle cx="95" cy="227.05" r="9"/>
+                      <circle cx="84" cy="230" r="9"/>
+                      <circle cx="73" cy="227.05" r="9"/>
+                      <circle cx="64.95" cy="219" r="9"/>
+                      <circle cx="62" cy="208" r="9"/>
+                      <circle cx="64.95" cy="197" r="9"/>
+                      <circle cx="73" cy="188.95" r="9"/>
+                      <circle cx="84" cy="186" r="9"/>
+                      <circle cx="95" cy="188.95" r="9"/>
+                      <circle cx="103.05" cy="197" r="9"/>
+                    </g>
+                    <!-- 보송한 결 -->
+                    <circle cx="73" cy="191" r="6" fill="#EE5A6C" opacity="0.75"/>
+                    <circle cx="83" cy="186" r="4.5" fill="#EE5A6C" opacity="0.65"/>
+                    <circle cx="66" cy="199" r="4" fill="#EE5A6C" opacity="0.55"/>
+                    <g fill="none" stroke="#A8132A" stroke-width="1.6" stroke-linecap="round">
+                      <path d="M97 226 q3 -4 7 -1"/>
+                      <path d="M64 212 q2 -4 6 -3"/>
+                      <path d="M100 194 q3 2 2 6"/>
+                      <path d="M80 229 q3 -3 6 0"/>
+                    </g>
+                    <circle cx="77" cy="207" r="6.5" fill="#FFFFFF"/>
+                    <circle cx="94" cy="207" r="6.5" fill="#FFFFFF"/>
+                    <circle cx="79.5" cy="207.5" r="3.2" fill="#111214"/>
+                    <circle cx="96.5" cy="207.5" r="3.2" fill="#111214"/>
+                    <circle cx="80.5" cy="206.3" r="1" fill="#FFFFFF"/>
+                    <circle cx="97.5" cy="206.3" r="1" fill="#FFFFFF"/>
+                    <path d="M81 218 Q86 222 91 218" fill="none" stroke="#111214" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="70" cy="216" rx="4" ry="2.5" fill="#FF9AA8" opacity="0.8"/>
+                    <ellipse cx="101" cy="216" rx="4" ry="2.5" fill="#FF9AA8" opacity="0.8"/>
+                  </g>
+
+                  <!-- 서류 클립보드 -->
+                  <rect x="408" y="176" width="72" height="96" rx="5" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="2"/>
+                  <rect x="430" y="170" width="28" height="12" rx="3" fill="#C8102E"/>
+                  <rect x="418" y="194" width="40" height="5" rx="2.5" fill="#111214"/>
+                  <g fill="#C9CBD0">
+                    <rect x="418" y="208" width="52" height="4" rx="2"/>
+                    <rect x="418" y="218" width="46" height="4" rx="2"/>
+                    <rect x="418" y="228" width="52" height="4" rx="2"/>
+                    <rect x="418" y="238" width="34" height="4" rx="2"/>
+                  </g>
+                  <path d="M450 254 L456 260 L468 246" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- 서류 몇 장 (책상 위) -->
+                  <polygon points="318,288 372,284 376,292 322,296" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="1.5"/>
+                  <polygon points="322,284 374,280 378,287 326,291" fill="#F3F3F5" stroke="#C9CBD0" stroke-width="1.5"/>
+
+                  <!-- 커피 머그컵 -->
+                  <g fill="none" stroke="#9A9CA3" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M384 238 Q378 228 384 220 Q390 212 384 204"/>
+                    <path d="M398 236 Q392 226 398 218 Q404 210 398 202"/>
+                  </g>
+                  <path d="M408 256 Q424 256 424 268 Q424 280 408 280" fill="none" stroke="#C9CBD0" stroke-width="5"/>
+                  <rect x="372" y="246" width="38" height="42" rx="6" fill="#FFFFFF" stroke="#C9CBD0" stroke-width="2"/>
+                  <rect x="373" y="262" width="36" height="8" fill="#C8102E"/>
+                  <ellipse cx="391" cy="248" rx="18" ry="4.5" fill="#4A2E22"/>
+                  <ellipse cx="386" cy="247" rx="6" ry="1.4" fill="#7A5240" opacity="0.8"/>
+                </svg>
+              </div>
+            </div>
+
+            <figcaption class="scene-caption">
+              <div class="scene-caption-head">
+                <h2 id="scene-caption-title">그림 속 작업실이 말하는 것</h2>
+                <button class="motion-toggle" id="motion-toggle" type="button" data-state="running">
+                  <span class="icon" aria-hidden="true"></span>
+                  <span class="label">움직임 멈춤</span>
+                </button>
+              </div>
+              <p>제가 일하는 방식을 하나의 책상에 담았습니다. 차분하게 정리된 작업실은 꼼꼼함을, 붉은 포인트는 일에 대한 열정을 뜻합니다.</p>
+              <ul class="scene-legend">
+                <li><span><strong>모니터 차트</strong> 데이터로 근거를 세우는 분석 습관</span></li>
+                <li><span><strong>책과 서류</strong> 영문학·경영학 공부와 무역 서류의 정확성</span></li>
+                <li><span><strong>커피 머그컵</strong> 끝까지 몰입하는 꾸준함</span></li>
+              </ul>
+              <p class="motion-status" id="motion-status" aria-live="polite"></p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 자기소개 -->
+        <div class="intro-block" aria-labelledby="intro-title">
+          <div class="intro-grid">
+            <div class="intro-main">
+              <span class="section-kicker" style="color:#FF8A9B">About Me</span>
+              <h2 id="intro-title">말의 맥락과 숫자의 근거를 함께 보는 사람</h2>
+              <p>영어영문학에서는 표현 뒤에 숨은 문화와 의도를 읽는 법을, 경영학에서는 데이터와 구조로 판단하는 법을 배웠습니다. 두 시선을 합쳐 해외 파트너와 오해 없이 소통하는 실무자가 되고자 합니다.</p>
+              <button class="btn btn-primary btn-small" type="button" data-detail="about">자기소개 상세보기</button>
+            </div>
+            <article class="value-card">
+              <span class="num">01 · 연결</span>
+              <h3>맥락까지 번역합니다</h3>
+              <p>단어가 아니라 상대의 의도와 문화를 이해한 뒤 답합니다.</p>
+            </article>
+            <article class="value-card">
+              <span class="num">02 · 근거</span>
+              <h3>데이터로 말합니다</h3>
+              <p>감이 아닌 SQL·엑셀로 정리한 숫자로 판단을 뒷받침합니다.</p>
+            </article>
+            <article class="value-card">
+              <span class="num">03 · 끈기</span>
+              <h3>끝까지 확인합니다</h3>
+              <p>서류 한 줄, 수치 하나까지 다시 확인하는 습관이 있습니다.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. 프로젝트 ===================== -->
+    <section class="section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="section-kicker">Projects</span>
+            <h2 class="section-title" id="projects-title">데이터와 비즈니스를 함께 본 두 프로젝트</h2>
+            <p class="section-desc">하나는 데이터베이스로 직접 데이터를 다뤘고, 다른 하나는 글로벌 기업의 전략을 영문 자료로 분석했습니다.</p>
+          </div>
+          <svg class="book-deco" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><use href="#book-open" width="160" height="110"/></svg>
+        </div>
+
+        <div class="project-grid">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-index">PROJECT 01</span>
+              <h3>방송 데이터로 본 세대 간 미디어 격차</h3>
+              <p class="project-meta">데이터베이스 강의 · 2026년 2학기</p>
+            </div>
+            <div class="project-body">
+              <p>방송 콘텐츠 분석 시스템에서 제공하는 시청률·온라인 화제성 데이터를 수집해, 분석에 쓸 수 있도록 <strong>관계형 데이터베이스로 구조화</strong>한 프로젝트입니다.</p>
+              <ul class="point-list">
+                <li><strong>주제 선정</strong> 사회 문제 해결형 주제로 '세대 간 미디어 격차' 선정</li>
+                <li><strong>데이터 수집</strong> 시스템에서 제공하는 2017년 이후 데이터 범위 확인</li>
+                <li><strong>데이터 설계</strong> 프로그램·회차·시청률·화제성 테이블로 나눠 정규화</li>
+              </ul>
+              <ul class="chip-list" aria-label="사용 도구">
+                <li class="chip chip-red">SQL</li>
+                <li class="chip">ERD 설계</li>
+                <li class="chip">Excel</li>
+                <li class="chip">방송 데이터</li>
+              </ul>
+              <div class="card-footer">
+                <span class="chip">개인 과제</span>
+                <button class="btn btn-dark btn-small" type="button" data-detail="project-db">상세보기</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-index">PROJECT 02</span>
+              <h3>아마존 비즈니스 모델 분석</h3>
+              <p class="project-meta">경영정보론 · 기업 IT 활용 사례 조별 발표</p>
+            </div>
+            <div class="project-body">
+              <p>글로벌 이커머스 기업 <strong>아마존</strong>이 IT와 데이터를 활용해 고객 경험과 수익 구조를 어떻게 만들어 가는지 분석했습니다.</p>
+              <ul class="point-list">
+                <li><strong>자료 조사</strong> 아마존 공식 발표·연례 보고서 등 영문 1차 자료 정리</li>
+                <li><strong>분석 틀</strong> 가치사슬·비즈니스 모델 캔버스·SWOT 적용</li>
+                <li><strong>시사점</strong> 무역·B2B 거래에 적용할 수 있는 데이터 기반 고객 관리 제안</li>
+              </ul>
+              <ul class="chip-list" aria-label="사용 방법론">
+                <li class="chip chip-red">비즈니스 모델 캔버스</li>
+                <li class="chip">가치사슬</li>
+                <li class="chip">SWOT</li>
+                <li class="chip">영문 리서치</li>
+              </ul>
+              <div class="card-footer">
+                <span class="chip">조별 · 자료조사 및 발표</span>
+                <button class="btn btn-dark btn-small" type="button" data-detail="project-amazon">상세보기</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. 역량 ===================== -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="section-kicker">Skills</span>
+            <h2 class="section-title" id="skills-title">무역 실무에 바로 쓰는 두 가지 역량</h2>
+            <p class="section-desc">해외 파트너와 정확하게 소통하는 외국어 역량, 거래 판단을 숫자로 뒷받침하는 분석적 역량입니다.</p>
+          </div>
+          <svg class="book-deco" viewBox="0 0 160 120" aria-hidden="true" focusable="false"><use href="#book-stack" width="160" height="120"/></svg>
+        </div>
+
+        <div class="skill-grid">
+          <article class="card skill-card">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">EN</span>
+              <div>
+                <h3>외국어 역량</h3>
+                <p>English for Business Communication</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li><strong>비즈니스 영문 작성</strong><span>문의 회신, 견적 요청, 일정 조율 이메일을 목적에 맞는 어조로 작성</span></li>
+              <li><strong>영문 1차 자료 리서치</strong><span>기업 발표문·IR 자료·해외 기사를 읽고 핵심을 한국어로 요약</span></li>
+              <li><strong>문화적 맥락 해석</strong><span>영어 은유 표현 수업에서 표현 뒤에 담긴 문화적 의미를 해석</span></li>
+            </ul>
+            <div class="skill-proof">
+              <div class="proof"><b>TOEIC 850</b><small>2025.11 취득</small></div>
+              <div class="proof"><b>영문 보고서</b><small>조별 과제 작성 경험</small></div>
+            </div>
+            <div class="card-footer">
+              <span class="chip">영문 보고서 · 발표 경험</span>
+              <button class="btn btn-dark btn-small" type="button" data-detail="skill-language">상세보기</button>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="skill-head">
+              <span class="skill-icon dark" aria-hidden="true">DA</span>
+              <div>
+                <h3>분석적 역량</h3>
+                <p>Data &amp; Business Analysis</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li><strong>SQL · 데이터베이스</strong><span>테이블 설계, JOIN·GROUP BY·서브쿼리로 지표 집계</span></li>
+              <li><strong>Excel · Python 기초</strong><span>피벗 테이블·조건부 서식, pandas로 데이터 정리</span></li>
+              <li><strong>경영 분석 프레임워크</strong><span>가치사슬·비즈니스 모델 캔버스·SWOT로 기업 전략 구조화</span></li>
+            </ul>
+            <div class="skill-proof">
+              <div class="proof"><b>SQL</b><small>방송 데이터 DB 프로젝트</small></div>
+              <div class="proof"><b>Python</b><small>데이터과학 프로그래밍 수강</small></div>
+            </div>
+            <div class="card-footer">
+              <span class="chip">문제 정의 → 근거 → 전달</span>
+              <button class="btn btn-dark btn-small" type="button" data-detail="skill-analysis">상세보기</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. 활동 기록 ===================== -->
+    <section class="section-alt" id="activities" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="section-kicker">Activities</span>
+            <h2 class="section-title" id="activities-title">활동 기록</h2>
+            <p class="section-desc">수업 안팎에서 언어와 비즈니스, 데이터를 연결해 온 기록입니다.</p>
+          </div>
+          <svg class="book-deco" viewBox="0 0 190 120" aria-hidden="true" focusable="false"><use href="#book-row" width="190" height="120"/></svg>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="활동 분류 필터">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="filter-btn" type="button" data-filter="study" aria-pressed="false">학업</button>
+          <button class="filter-btn" type="button" data-filter="extra" aria-pressed="false">교내활동·경험</button>
+          <button class="filter-btn" type="button" data-filter="lang" aria-pressed="false">어학·자격</button>
+          <span class="filter-count" id="filter-count" aria-live="polite"></span>
+        </div>
+
+        <ol class="timeline" id="timeline">
+          <li class="timeline-item" data-category="study">
+            <div class="timeline-date">2026.09 – 12</div>
+            <div class="timeline-card">
+              <span class="tag tag-study">학업</span>
+              <h3>경영정보론 기업 사례 분석 발표</h3>
+              <p>IT 활용 기업 사례 조별 발표에서 아마존을 맡아 영문 자료 조사와 비즈니스 모델 분석, 발표를 담당했습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="study">
+            <div class="timeline-date">2026.09 – 12</div>
+            <div class="timeline-card">
+              <span class="tag tag-study">학업</span>
+              <h3>영어 은유표현 강의 조별 조사</h3>
+              <p>조원들과 역할을 나눠 영문 자료를 조사하고, 조사 내용을 영문 보고서로 정리했습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="study">
+            <div class="timeline-date">2026.10 – 11</div>
+            <div class="timeline-card">
+              <span class="tag tag-study">학업</span>
+              <h3>데이터 분석 사례 조사: 듀오링고의 이용자 유치</h3>
+              <p>듀오링고가 이용자를 모으고 붙잡기 위해 어떤 지표를 보고, 어떤 실험으로 결정을 내리는지 데이터 분석 관점에서 정리했습니다.</p>
+              <button class="btn btn-outline btn-small" type="button" data-detail="duolingo">상세보기</button>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="extra">
+            <div class="timeline-date">2026.07 – 08</div>
+            <div class="timeline-card">
+              <span class="tag tag-extra">교내활동·경험</span>
+              <h3>방학 중 편의점 아르바이트</h3>
+              <p>주 3회 근무하며 음료·간식 재고를 엑셀 표로 정리해 발주 시점을 놓치지 않도록 도왔습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="lang">
+            <div class="timeline-date">2026.01</div>
+            <div class="timeline-card">
+              <span class="tag tag-lang">어학·자격</span>
+              <h3>컴퓨터활용능력 2급 취득</h3>
+              <p>겨울방학 동안 준비해 엑셀 함수와 표 정리 기본기를 다졌습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="lang">
+            <div class="timeline-date">2025.11</div>
+            <div class="timeline-card">
+              <span class="tag tag-lang">어학·자격</span>
+              <h3>TOEIC 850점 취득</h3>
+              <p>독해 파트의 비즈니스 문서 유형을 중심으로 꾸준히 공부했습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="study">
+            <div class="timeline-date">2025.09 – 12</div>
+            <div class="timeline-card">
+              <span class="tag tag-study">학업</span>
+              <h3>SQL · 엑셀 기초 스터디 참여</h3>
+              <p>주변 사람들과 주 1회 모여 기초 문제를 풀고, 막힌 부분을 서로 설명해 주며 공부했습니다.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-category="extra">
+            <div class="timeline-date">2025.03 – 12</div>
+            <div class="timeline-card">
+              <span class="tag tag-extra">교내활동·경험</span>
+              <h3>영어 원서 읽기 소모임</h3>
+              <p>학과 소모임에서 한 학기에 원서 한 권씩 읽고, 매주 인상 깊은 문장과 감상을 나눴습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 5. 연락처 ===================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="section-kicker" style="color:#FF8A9B">Contact</span>
+            <h2 class="section-title" id="contact-title">함께 일할 기회를 기다립니다</h2>
+            <p class="section-desc">포트폴리오에 대한 질문이나 면접 일정 문의는 이메일로 편하게 연락해 주세요.</p>
+          </div>
+          <svg class="book-deco small" viewBox="0 0 140 120" aria-hidden="true" focusable="false"><use href="#book-closed" width="140" height="120"/></svg>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card primary">
+            <span class="contact-label">EMAIL</span><br>
+            <a class="contact-email" id="contact-email" href="mailto:lament0923@gmail.com">lament0923@gmail.com</a>
+            <div class="contact-actions">
+              <a class="btn btn-dark" href="mailto:lament0923@gmail.com?subject=%5B%EA%B0%80%EC%83%81%EB%AC%B4%EC%97%AD%ED%9A%8C%EC%82%AC%5D%20%EC%96%91%EC%9A%B0%EC%A7%84%EB%8B%98%EA%BB%98">메일 보내기</a>
+              <button class="btn btn-light" type="button" id="copy-email" data-email="lament0923@gmail.com">주소 복사</button>
+            </div>
+            <p class="copy-status" id="copy-status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">PROFILE</span>
+            <ul class="contact-list">
+              <li><span>이름</span><strong>양우진 (Yang Woojin)</strong></li>
+              <li><span>소속</span><strong>가톨릭대학교 영어영문학과 · 경영학과 복수전공</strong></li>
+              <li><span>지원</span><strong>가상무역회사 해외영업 · 무역사무</strong></li>
+              <li><span>답장</span><strong>메일 확인 후 24시간 이내 회신</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-left">
+        <svg class="footer-book" viewBox="0 0 140 120" aria-hidden="true" focusable="false"><use href="#book-closed" width="140" height="120"/></svg>
+        <span>© 2026 양우진 · Portfolio for 가상무역회사</span>
+      </span>
+      <a href="#about">맨 위로</a>
+    </div>
+  </footer>
+
+  <!-- ===================== 상세보기 대화상자 ===================== -->
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <div>
+        <p class="dialog-kicker" id="dialog-kicker"></p>
+        <h2 id="dialog-title"></h2>
+      </div>
+      <button class="dialog-close" type="button" id="dialog-close" aria-label="상세보기 닫기">×</button>
+    </div>
+    <div class="dialog-body" id="dialog-body"></div>
+  </dialog>
+
+  <!-- 상세보기 내용 -->
+  <template id="detail-about" data-kicker="ABOUT ME" data-title="자기소개">
+    <div>
+      <h3>왜 무역인가</h3>
+      <p>영어 은유 표현을 공부하며 같은 문장도 문화에 따라 전혀 다르게 읽힌다는 사실을 배웠습니다. 국가와 국가 사이에서 말과 상품이 오가는 무역은 이 '맥락의 차이'를 가장 정확하게 다뤄야 하는 일이라고 생각해 가상무역회사에 지원했습니다.</p>
+    </div>
+    <div>
+      <h3>두 전공이 만드는 강점</h3>
+      <ul class="point-list">
+        <li><strong>영어영문학</strong> 표현의 뉘앙스와 상대 문화를 읽는 힘, 영문 작성·발표 능력</li>
+        <li><strong>경영학</strong> 기업 전략을 구조화하는 프레임워크와 데이터 분석 능력</li>
+        <li><strong>결합</strong> 해외 파트너의 요구를 정확히 이해하고, 숫자로 근거를 갖춘 제안을 만드는 실무자</li>
+      </ul>
+    </div>
+    <div>
+      <h3>입사 후 목표</h3>
+      <ol class="steps">
+        <li><strong>1년 차</strong> 수출입 서류와 거래 절차를 실수 없이 처리하는 기본기 확보</li>
+        <li><strong>3년 차</strong> 담당 국가·품목의 거래 데이터를 정리해 바이어별 맞춤 제안 주도</li>
+        <li><strong>5년 차</strong> 신규 시장 조사부터 계약까지 이끄는 해외영업 담당자로 성장</li>
+      </ol>
+    </div>
+  </template>
+
+  <template id="detail-project-db" data-kicker="PROJECT 01 · DATABASE" data-title="방송 데이터로 본 세대 간 미디어 격차">
+    <div>
+      <h3>주제 선정</h3>
+      <p>최근 방송 콘텐츠는 온라인 화제성으로 평가받는 경우가 많습니다. 인터넷 반응이 젊은 세대에 치우쳐 있다는 점에 주목해, 시청률과 온라인 화제성 데이터를 함께 다루는 '세대 간 미디어 격차'를 주제로 정했습니다.</p>
+    </div>
+    <div>
+      <h3>데이터와 설계</h3>
+      <p>방송 콘텐츠 분석 시스템에서 제공되는 2017년 이후 데이터를 기준으로 아래와 같이 테이블을 나누어 중복을 줄였습니다.</p>
+      <div class="table-wrap" style="margin-top:10px">
+        <table class="detail-table">
+          <thead><tr><th>테이블</th><th>주요 컬럼</th><th>역할</th></tr></thead>
+          <tbody>
+            <tr><td>program</td><td>program_id, 이름, 장르, 채널, 첫 방송일</td><td>프로그램 기본 정보</td></tr>
+            <tr><td>episode</td><td>episode_id, program_id, 방송일</td><td>회차 단위 연결</td></tr>
+            <tr><td>rating</td><td>episode_id, 시청률, 연령대별 시청 비중</td><td>전통 지표</td></tr>
+            <tr><td>buzz</td><td>episode_id, 화제성 점수, 언급량</td><td>온라인 지표</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h3>설계하며 신경 쓴 점</h3>
+      <ul class="point-list">
+        <li>방송일·회차 기준을 통일해 서로 다른 지표를 같은 단위로 연결</li>
+        <li>프로그램 정보는 한 번만 저장하고 회차별 수치는 별도 테이블로 분리</li>
+        <li>컬럼 이름과 단위를 문서로 정리해 조원 누구나 같은 의미로 사용</li>
+      </ul>
+    </div>
+    <div>
+      <h3>배운 점 · 무역 실무 연결</h3>
+      <p>데이터를 다루기 전에 기준을 맞추고 구조를 설계하는 일이 가장 중요하다는 것을 배웠습니다. 무역에서도 거래처·품목·주문 데이터를 정리된 구조로 관리해, 필요할 때 바로 꺼내 쓸 수 있게 하겠습니다.</p>
+    </div>
+  </template>
+
+  <template id="detail-project-amazon" data-kicker="PROJECT 02 · BUSINESS ANALYSIS" data-title="아마존 비즈니스 모델 분석">
+    <div>
+      <h3>개요</h3>
+      <p>경영정보론 수업의 'IT 활용 기업 사례' 조별 발표에서 아마존을 맡았습니다. 온라인 쇼핑몰에서 시작한 아마존이 IT와 데이터를 바탕으로 사업 영역을 넓히고 수익원을 다양하게 만든 과정을 분석했습니다.</p>
+    </div>
+    <div>
+      <h3>분석 틀</h3>
+      <div class="table-wrap">
+        <table class="detail-table">
+          <thead><tr><th>프레임워크</th><th>살펴본 내용</th></tr></thead>
+          <tbody>
+            <tr><td>가치사슬</td><td>상품 탐색 → 주문 → 물류 → 배송 → 고객 응대 단계별 IT 활용</td></tr>
+            <tr><td>비즈니스 모델 캔버스</td><td>고객 가치 제안, 직접 판매·판매자 수수료·광고·구독·클라우드 수익원</td></tr>
+            <tr><td>SWOT</td><td>고객 데이터와 물류 인프라(강점), 각국 규제와 경쟁 심화(위협) 등</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h3>핵심 분석 내용</h3>
+      <ul class="point-list">
+        <li><strong>고객 경험</strong> 구매 이력 데이터를 활용한 추천과 빠른 배송으로 재구매 유도</li>
+        <li><strong>판매자 생태계</strong> 외부 판매자에게 판매 공간과 물류 서비스를 제공해 상품 구색 확대</li>
+        <li><strong>수익 다각화</strong> 상품 판매 외에 광고, 구독 멤버십, 클라우드(AWS)로 수익원 분산</li>
+      </ul>
+    </div>
+    <div>
+      <h3>나의 역할</h3>
+      <ul class="point-list">
+        <li>아마존 공식 발표·연례 보고서 등 영문 자료 조사와 요약</li>
+        <li>비즈니스 모델 캔버스 작성 및 발표 슬라이드 구성</li>
+        <li>질의응답 대비 예상 질문 정리와 발표</li>
+      </ul>
+    </div>
+    <div>
+      <h3>무역회사에 주는 시사점</h3>
+      <p>아마존이 고객 데이터로 재구매를 이끌어 내듯, 무역회사도 바이어별 주문 이력과 문의 내용을 정리해 두면 재주문 시기를 예측하고 맞춤 제안을 할 수 있습니다. 그 출발점은 정확하고 일관된 거래 데이터라는 점을 배웠습니다.</p>
+    </div>
+  </template>
+
+  <template id="detail-duolingo" data-kicker="ACTIVITY · DATA ANALYSIS CASE STUDY" data-title="듀오링고의 이용자 유치를 위한 데이터 분석 사례 조사">
+    <div>
+      <h3>조사한 질문</h3>
+      <p>무료로 시작할 수 있는 언어 학습 앱 듀오링고는 어떻게 이용자를 모으고, 계속 돌아오게 만들까? 기능 자체보다 <strong>그 기능을 결정하는 데 쓰인 데이터 분석 방식</strong>에 초점을 맞춰 영문 자료를 읽고 정리했습니다.</p>
+    </div>
+    <div>
+      <h3>1. 무엇을 측정하는가: 핵심 지표</h3>
+      <ul class="point-list">
+        <li><strong>일간 활성 이용자(DAU)</strong> 매일 학습하는 사람이 얼마나 되는지를 성장의 중심 지표로 삼음</li>
+        <li><strong>이용자 상태 구분</strong> 신규·꾸준히 이용·쉬는 중·복귀 이용자로 나눠 상태 간 이동을 추적</li>
+        <li><strong>유지율</strong> 새로 가입한 사람보다 이미 이용 중인 사람을 계속 붙잡는 것이 DAU에 더 크게 작용한다는 점을 데이터로 확인</li>
+      </ul>
+    </div>
+    <div>
+      <h3>2. 어떻게 결정하는가: 실험과 분석</h3>
+      <ol class="steps">
+        <li><strong>A/B 테스트</strong> 화면·문구·기능을 바꿀 때 이용자를 두 집단으로 나눠 실제 학습 지속률을 비교한 뒤 적용</li>
+        <li><strong>퍼널 분석</strong> 가입 → 첫 레슨 완료 → 다음 날 복귀 단계에서 이탈이 큰 구간을 찾아 개선</li>
+        <li><strong>알림 최적화</strong> 학습 알림의 문구와 보내는 시점을 실험하고, 반응이 떨어지는 문구는 덜 보내도록 조정</li>
+      </ol>
+    </div>
+    <div>
+      <h3>3. 데이터로 검증된 장치</h3>
+      <div class="table-wrap">
+        <table class="detail-table">
+          <thead><tr><th>장치</th><th>노린 행동</th><th>확인하는 지표</th></tr></thead>
+          <tbody>
+            <tr><td>연속 학습 기록(스트릭)</td><td>매일 조금씩 학습하는 습관</td><td>다음 날 복귀율, DAU</td></tr>
+            <tr><td>주간 리그(순위표)</td><td>다른 이용자와 가벼운 경쟁</td><td>주간 학습량, 유지율</td></tr>
+            <tr><td>학습 알림</td><td>쉬고 있는 이용자의 복귀</td><td>알림 후 복귀율</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h3>정리하며 배운 점 · 무역 실무 연결</h3>
+      <p>좋은 아이디어도 지표로 확인하기 전에는 가설일 뿐이라는 점을 배웠습니다. 무역에서도 거래처를 신규·재주문·휴면으로 나눠 상태 변화를 살피고, 재주문율 같은 지표로 영업 활동의 효과를 확인하는 방식으로 응용하고 싶습니다.</p>
+    </div>
+  </template>
+
+  <template id="detail-skill-language" data-kicker="SKILL · LANGUAGE" data-title="외국어 역량">
+    <div>
+      <h3>무엇을 할 수 있나요</h3>
+      <ul class="point-list">
+        <li><strong>작성</strong> 문의 회신, 견적 요청, 선적 일정 안내 등 목적이 분명한 영문 이메일</li>
+        <li><strong>독해</strong> 계약 조건·기업 자료·해외 기사를 빠르게 읽고 한국어로 요약</li>
+        <li><strong>말하기</strong> 조별 발표에서 영문 자료 내용을 설명하며 말하기 연습</li>
+        <li><strong>맥락</strong> 영어 은유 표현 수업과 원서 읽기 소모임으로 직역이 아닌 의도 중심의 이해</li>
+      </ul>
+    </div>
+    <div>
+      <h3>작성 예시 · 바이어 문의 회신</h3>
+      <div class="mail-sample" lang="en">Subject: Re: Inquiry on Product Specifications and Lead Time
+
+Dear Ms. Carter,
+
+Thank you for your interest in our products. Please find the specification sheet attached.
+Our standard lead time is four weeks after order confirmation, and we can offer FOB Busan terms.
+
+If you could share your expected order quantity, I will prepare a formal quotation within two business days.
+
+Best regards,
+Woojin Yang</div>
+    </div>
+    <div>
+      <h3>어학 기록</h3>
+      <div class="table-wrap">
+        <table class="detail-table">
+          <thead><tr><th>항목</th><th>결과</th><th>시기</th></tr></thead>
+          <tbody>
+            <tr><td>TOEIC</td><td>850</td><td>2025.11</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </template>
+
+  <template id="detail-skill-analysis" data-kicker="SKILL · ANALYSIS" data-title="분석적 역량">
+    <div>
+      <h3>일하는 순서</h3>
+      <ol class="steps">
+        <li><strong>문제 정의</strong> 무엇을 판단하려는지 한 문장 질문으로 정리합니다.</li>
+        <li><strong>데이터 구조화</strong> 필요한 데이터를 테이블로 나누고 기준(기간·단위)을 맞춥니다.</li>
+        <li><strong>검증</strong> SQL·엑셀로 집계하고 예외값과 누락을 다시 확인합니다.</li>
+        <li><strong>전달</strong> 결론 → 근거 → 한계 순서로 한 장 요약을 만듭니다.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>도구별 숙련도</h3>
+      <div class="table-wrap">
+        <table class="detail-table">
+          <thead><tr><th>도구</th><th>할 수 있는 일</th><th>사용 경험</th></tr></thead>
+          <tbody>
+            <tr><td>SQL</td><td>테이블 설계, JOIN·GROUP BY·서브쿼리 집계</td><td>방송 데이터 DB 프로젝트, SQL 스터디</td></tr>
+            <tr><td>Excel</td><td>피벗 테이블, VLOOKUP, 조건부 서식</td><td>컴퓨터활용능력 2급, 편의점 아르바이트 재고표</td></tr>
+            <tr><td>Python</td><td>pandas로 불러오기·정리·기초 통계</td><td>데이터과학 프로그래밍 수강</td></tr>
+            <tr><td>지표·실험 이해</td><td>DAU·유지율 같은 지표와 A/B 테스트 흐름 이해</td><td>듀오링고 사례 조사</td></tr>
+            <tr><td>경영 프레임워크</td><td>가치사슬, 비즈니스 모델 캔버스, SWOT</td><td>아마존 비즈니스 모델 분석</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h3>무역 업무에서의 활용</h3>
+      <p>국가·품목별 수출입 실적과 바이어별 주문 이력을 정리해 재주문 시기와 우선 관리 거래처를 찾는 데 분석 역량을 쓰겠습니다.</p>
+    </div>
+  </template>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* =====================================================
+       1. 메뉴: 모바일 열기/닫기 + 현재 섹션 표시
+       ===================================================== */
+    var header = document.getElementById('site-header');
+    var menuToggle = document.getElementById('menu-toggle');
+    var nav = document.getElementById('site-nav');
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+    var desktopMQ = window.matchMedia('(min-width: 861px)');
+
+    function setMenu(open) {
+      header.classList.toggle('nav-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    }
+    menuToggle.addEventListener('click', function () {
+      setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+    });
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () { setMenu(false); });
+    });
+    document.addEventListener('click', function (e) {
+      if (header.classList.contains('nav-open') && !header.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && header.classList.contains('nav-open')) {
+        setMenu(false);
+        menuToggle.focus();
+      }
+    });
+    function onDesktopChange() { if (desktopMQ.matches) setMenu(false); }
+    if (desktopMQ.addEventListener) desktopMQ.addEventListener('change', onDesktopChange);
+    else if (desktopMQ.addListener) desktopMQ.addListener(onDesktopChange);
+
+    function setActive(id) {
+      navLinks.forEach(function (link) {
+        var on = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('is-active', on);
+        if (on) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    var sections = navLinks
+      .map(function (link) { return document.querySelector(link.getAttribute('href')); })
+      .filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      var sectionObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) setActive(entry.target.id);
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(function (s) { sectionObserver.observe(s); });
+    }
+    setActive('about');
+
+    /* =====================================================
+       2. 상세보기 대화상자
+       ===================================================== */
+    var dialog = document.getElementById('detail-dialog');
+    var dialogTitle = document.getElementById('dialog-title');
+    var dialogKicker = document.getElementById('dialog-kicker');
+    var dialogBody = document.getElementById('dialog-body');
+    var dialogClose = document.getElementById('dialog-close');
+    var supportsDialog = typeof dialog.showModal === 'function';
+    var lastOpener = null;
+
+    function openDetail(key, opener) {
+      var tpl = document.getElementById('detail-' + key);
+      if (!tpl) return;
+      lastOpener = opener || null;
+      dialogTitle.textContent = tpl.getAttribute('data-title') || '';
+      dialogKicker.textContent = tpl.getAttribute('data-kicker') || '';
+      dialogBody.innerHTML = '';
+      dialogBody.appendChild(tpl.content.cloneNode(true));
+      dialogBody.scrollTop = 0;
+      document.documentElement.classList.add('modal-open');
+      if (supportsDialog) {
+        dialog.showModal();
+      } else {
+        dialog.setAttribute('open', '');
+        dialog.classList.add('fallback-open');
+      }
+      dialogClose.focus();
+    }
+    function closeDetail() {
+      if (supportsDialog) { if (dialog.open) dialog.close(); }
+      else { dialog.removeAttribute('open'); dialog.classList.remove('fallback-open'); onDialogClosed(); }
+    }
+    function onDialogClosed() {
+      document.documentElement.classList.remove('modal-open');
+      if (lastOpener && typeof lastOpener.focus === 'function') lastOpener.focus();
+      lastOpener = null;
+    }
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('[data-detail]') : null;
+      if (btn) openDetail(btn.getAttribute('data-detail'), btn);
+    });
+    dialogClose.addEventListener('click', closeDetail);
+    dialog.addEventListener('close', onDialogClosed);
+    dialog.addEventListener('click', function (e) {
+      if (e.target === dialog) closeDetail(); // 바깥(배경) 클릭 시 닫기
+    });
+    if (!supportsDialog) {
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && dialog.hasAttribute('open')) closeDetail();
+      });
+    }
+
+    /* =====================================================
+       3. 활동 기록 필터
+       ===================================================== */
+    var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+    var timelineItems = Array.prototype.slice.call(document.querySelectorAll('#timeline .timeline-item'));
+    var filterCount = document.getElementById('filter-count');
+
+    function applyFilter(type) {
+      var shown = 0;
+      timelineItems.forEach(function (item) {
+        var match = type === 'all' || item.getAttribute('data-category') === type;
+        item.hidden = !match;
+        if (match) shown++;
+      });
+      filterBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === type));
+      });
+      filterCount.textContent = '총 ' + shown + '건';
+    }
+    filterBtns.forEach(function (b) {
+      b.addEventListener('click', function () { applyFilter(b.getAttribute('data-filter')); });
+    });
+    applyFilter('all');
+
+    /* =====================================================
+       4. 이메일 복사
+       ===================================================== */
+    var copyBtn = document.getElementById('copy-email');
+    var copyStatus = document.getElementById('copy-status');
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    copyBtn.addEventListener('click', function () {
+      var email = copyBtn.getAttribute('data-email');
+      function done(ok) {
+        copyStatus.textContent = ok ? '이메일 주소를 복사했습니다: ' + email
+                                    : '복사하지 못했습니다. 주소를 직접 선택해 주세요.';
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(function () { done(true); },
+                                                   function () { done(fallbackCopy(email)); });
+      } else {
+        done(fallbackCopy(email));
+      }
+    });
+
+    /* =====================================================
+       4-1. 흩날리는 종이: 섹션마다 배경층에 몇 장씩 생성
+            (고정 시드 난수 → 새로고침해도 배치가 같음)
+       ===================================================== */
+    (function createPapers() {
+      var seed = 20261207;
+      function rand() { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; }
+      function between(min, max) { return min + rand() * (max - min); }
+
+      var narrow = window.matchMedia('(max-width: 640px)').matches;
+      var svgNS = 'http://www.w3.org/2000/svg';
+      var targets = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+
+      targets.forEach(function (section) {
+        var dark = section.classList.contains('contact');
+        var count = narrow ? 2 : (section.id === 'about' ? 4 : 3);
+        var layer = document.createElement('div');
+        layer.className = 'paper-layer';
+        layer.setAttribute('aria-hidden', 'true');
+
+        for (var i = 0; i < count; i++) {
+          var fall = between(16, 26);           // 낙하 한 번에 걸리는 시간(초)
+          var slot = (i + 0.5) / count * 100;   // 가로로 고르게 분산
+          var wrap = document.createElement('div');
+          wrap.className = 'paper-fall';
+          wrap.style.left = Math.max(3, Math.min(95, slot + between(-10, 10))) + '%';
+          wrap.style.setProperty('--fall', fall.toFixed(1) + 's');
+          wrap.style.setProperty('--delay', (-between(0, fall)).toFixed(1) + 's'); // 처음부터 흩어진 상태
+
+          var svg = document.createElementNS(svgNS, 'svg');
+          svg.setAttribute('class', 'paper');
+          svg.setAttribute('viewBox', '0 0 30 38');
+          svg.setAttribute('focusable', 'false');
+          svg.style.setProperty('--size', Math.round(between(narrow ? 16 : 18, narrow ? 24 : 32)) + 'px');
+          svg.style.setProperty('--sway', between(2.8, 4.6).toFixed(1) + 's');
+          svg.style.setProperty('--op', (dark ? between(0.25, 0.4) : between(0.5, 0.8)).toFixed(2));
+          var use = document.createElementNS(svgNS, 'use');
+          use.setAttribute('href', rand() < 0.35 ? '#paper-sheet-red' : '#paper-sheet');
+          svg.appendChild(use);
+
+          wrap.appendChild(svg);
+          layer.appendChild(wrap);
+        }
+        section.insertBefore(layer, section.firstChild);
+
+        // 화면 밖 섹션의 종이는 잠시 멈춤 (불필요한 연산 방지)
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            layer.classList.toggle('is-idle', !entries[0].isIntersecting);
+          }).observe(section);
+        }
+      });
+    })();
+
+    /* =====================================================
+       5. 작업실 그림 움직임 (.scene-motion)
+          - 7초 주기 위아래 떠오름 (±10px)
+          - PC 마우스 추적: 약간 이동 + 기울기 최대 10도
+          - 스크롤: 위로 최대 20px
+          - requestAnimationFrame 시간값 기반 보간
+          - 터치/모바일: 마우스 추적 끔
+          - 멈춤 버튼, prefers-reduced-motion, 숨겨진 탭 대응
+       ===================================================== */
+    var scene = document.getElementById('scene-motion');
+    var frame = document.getElementById('scene-frame');
+    var motionBtn = document.getElementById('motion-toggle');
+    var motionLabel = motionBtn.querySelector('.label');
+    var motionStatus = document.getElementById('motion-status');
+
+    var CONFIG = {
+      floatPeriod: 7000,   // ms, 한 번 오르내리는 주기
+      floatAmp: 10,        // px, 위아래 떠오름 폭
+      pointerShiftX: 12,   // px, 마우스 방향 수평 이동 최대치
+      pointerShiftY: 6,    // px, 마우스 방향 수직 이동 최대치
+      maxTilt: 10,         // deg, 기울기 상한
+      maxScroll: 20,       // px, 스크롤 시 위로 이동 최대치
+      scrollRatio: 0.08,   // 스크롤 1px 당 이동량
+      smoothing: 160       // ms, 값이 목표를 따라가는 시간 상수 (클수록 느긋함)
+    };
+
+    var reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var fineMQ = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+    var state = {
+      userChoice: null,     // null: 시스템 설정 따름, 'play' | 'pause': 사용자가 직접 선택
+      inView: true,
+      rafId: 0,
+      lastTs: null,
+      motionTime: 0,        // 실제로 움직인 시간만 누적 (탭 복귀 시 튐 방지)
+      pointer: null,        // { x, y } 마지막 마우스 좌표 (마우스일 때만)
+      cur: { x: 0, y: 0, rx: 0, ry: 0, scroll: 0 }
+    };
+
+    function clamp(v, min, max) { return v < min ? min : v > max ? max : v; }
+
+    function isPaused() {
+      if (state.userChoice === 'pause') return true;
+      if (state.userChoice === 'play') return false;
+      return reduceMQ.matches;
+    }
+    function canTrackPointer() { return fineMQ.matches; }
+
+    function resetScene() {
+      state.cur = { x: 0, y: 0, rx: 0, ry: 0, scroll: 0 };
+      state.motionTime = 0;
+      scene.style.transform = '';
+    }
+
+    function tick(ts) {
+      if (state.lastTs === null) state.lastTs = ts;
+      var dt = Math.min(ts - state.lastTs, 64); // 프레임 지연 시 큰 점프 방지
+      state.lastTs = ts;
+      state.motionTime += dt;
+
+      // 시간 기반 지수 보간 계수 (주사율과 무관하게 같은 속도)
+      var k = 1 - Math.exp(-dt / CONFIG.smoothing);
+
+      // (1) 떠오름: 누적 시간으로 사인파
+      var floatY = Math.sin((state.motionTime / CONFIG.floatPeriod) * Math.PI * 2) * CONFIG.floatAmp;
+
+      // (2) 마우스 목표값 (PC에서만)
+      var tx = 0, ty = 0, trx = 0, try_ = 0;
+      if (state.pointer && canTrackPointer()) {
+        var rect = frame.getBoundingClientRect();
+        var cx = rect.left + rect.width / 2;
+        var cy = rect.top + rect.height / 2;
+        var nx = clamp((state.pointer.x - cx) / (window.innerWidth / 2), -1, 1);
+        var ny = clamp((state.pointer.y - cy) / (window.innerHeight / 2), -1, 1);
+        tx = nx * CONFIG.pointerShiftX;
+        ty = ny * CONFIG.pointerShiftY;
+        try_ = nx * CONFIG.maxTilt;   // 좌우 기울기
+        trx = -ny * CONFIG.maxTilt;   // 상하 기울기
+      }
+
+      // (3) 스크롤 목표값: 위로 최대 20px
+      var scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var tScroll = -clamp(scrollY * CONFIG.scrollRatio, 0, CONFIG.maxScroll);
+
+      var c = state.cur;
+      c.x += (tx - c.x) * k;
+      c.y += (ty - c.y) * k;
+      c.rx += (trx - c.rx) * k;
+      c.ry += (try_ - c.ry) * k;
+      c.scroll += (tScroll - c.scroll) * k;
+
+      var rx = clamp(c.rx, -CONFIG.maxTilt, CONFIG.maxTilt);
+      var ry = clamp(c.ry, -CONFIG.maxTilt, CONFIG.maxTilt);
+
+      scene.style.transform =
+        'translate3d(' + c.x.toFixed(2) + 'px,' + (floatY + c.y + c.scroll).toFixed(2) + 'px,0) ' +
+        'rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+
+      state.rafId = window.requestAnimationFrame(tick);
+    }
+
+    function start() {
+      if (state.rafId) return;
+      state.lastTs = null;
+      state.rafId = window.requestAnimationFrame(tick);
+    }
+    function stop() {
+      if (!state.rafId) return;
+      window.cancelAnimationFrame(state.rafId);
+      state.rafId = 0;
+      state.lastTs = null;
+    }
+
+    function updateMotion() {
+      var paused = isPaused();
+      var running = !paused && !document.hidden && state.inView;
+
+      if (running) start(); else stop();
+      if (paused) resetScene();
+
+      // 버튼과 상태 문구
+      motionBtn.setAttribute('data-state', paused ? 'paused' : 'running');
+      motionLabel.textContent = paused ? '움직임 재생' : '움직임 멈춤';
+
+      // 흩날리는 종이도 같은 버튼·설정·탭 상태를 따름
+      document.documentElement.classList.toggle('motion-paused', paused);
+      document.documentElement.classList.toggle('tab-hidden', document.hidden);
+
+      var reason;
+      if (paused) {
+        reason = state.userChoice === 'pause'
+          ? '그림과 흩날리는 종이의 움직임을 멈췄습니다.'
+          : '기기의 동작 줄이기 설정에 따라 움직임이 멈춰 있습니다.';
+      } else {
+        reason = canTrackPointer()
+          ? '그림이 천천히 떠 있고, 마우스와 스크롤에 반응합니다.'
+          : '그림이 천천히 떠 있고, 스크롤에 반응합니다.';
+      }
+      if (motionStatus.textContent !== reason) motionStatus.textContent = reason;
+
+      // 확인용 상태값 (개발자 도구에서 확인 가능)
+      frame.setAttribute('data-motion',
+        paused ? 'paused' : (document.hidden ? 'hidden-tab' : (state.inView ? 'running' : 'offscreen')));
+    }
+
+    motionBtn.addEventListener('click', function () {
+      state.userChoice = isPaused() ? 'play' : 'pause';
+      updateMotion();
+    });
+
+    // 마우스: pointerType이 'mouse'일 때만 추적, 터치·펜은 무시
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse' || !canTrackPointer()) {
+        state.pointer = null;
+        return;
+      }
+      state.pointer = { x: e.clientX, y: e.clientY };
+    }, { passive: true });
+    window.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse') state.pointer = null; // 터치하면 마우스 추적 해제
+    }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', function () { state.pointer = null; });
+    window.addEventListener('pointerout', function (e) {
+      if (!e.relatedTarget) state.pointer = null; // 창 밖으로 나가면 원위치
+    }, { passive: true });
+    window.addEventListener('blur', function () { state.pointer = null; });
+
+    // 숨겨진 탭에서는 정지
+    document.addEventListener('visibilitychange', updateMotion);
+
+    // 그림이 화면 밖이면 정지 (불필요한 연산 방지)
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        state.inView = entries[0].isIntersecting;
+        updateMotion();
+      }).observe(frame);
+    }
+
+    // 시스템 '동작 줄이기' 설정 / 입력 장치 변화 대응
+    function onMQChange() {
+      if (!canTrackPointer()) state.pointer = null;
+      updateMotion();
+    }
+    [reduceMQ, fineMQ].forEach(function (mq) {
+      if (mq.addEventListener) mq.addEventListener('change', onMQChange);
+      else if (mq.addListener) mq.addListener(onMQChange);
+    });
+
+    updateMotion();
+  })();
+  </script>
+</body>
+</html>
